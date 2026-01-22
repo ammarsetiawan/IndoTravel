@@ -1,0 +1,218 @@
+/* General Style */
+:root {
+    --primary: #0ea5e9;
+    --dark: #0f172a;
+    --light: #f8fafc;
+    --gray: #64748b;
+}
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--light);
+    color: var(--dark);
+}
+
+/* Navigation */
+nav {
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem 0;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.logo span { color: var(--primary); }
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--dark);
+    padding: 0.5rem 1.5rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: var(--primary);
+    border-radius: 50px;
+    color: white;
+}
+
+/* Jumbotron */
+.jumbotron {
+    height: 700px;
+    background: linear-gradient(rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.6)), 
+                url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1500&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.jumbotron h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--primary);
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background-color: #0284c7;
+}
+
+/* Layout */
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    display: flex;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+#content {
+    flex: 2;
+}
+
+aside {
+    flex: 1;
+}
+
+/* Card Style */
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+.featured-image {
+    width: 100%;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.badge {
+    display: inline-block;
+    background: var(--light);
+    color: var(--primary);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border: 1px solid var(--primary);
+}
+
+/* Profile Section */
+.profile-card {
+    text-align: center;
+    position: sticky;
+    top: 100px;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid var(--primary);
+}
+
+table {
+    width: 100%;
+    margin: 15px 0;
+}
+
+th { text-align: left; color: var(--gray); padding: 5px 0; }
+td { text-align: right; font-weight: 600; }
+
+/* Footer */
+footer {
+    padding: 30px;
+    background-color: var(--dark);
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.about {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: var(--light);
+    font-weight: 800;
+    padding: 15px;
+    transition: .3s ease-in-out;
+    background:var(--primary);
+    border-radius: 50px;
+    height: fit-content;
+    font-size: 15px;
+    border:solid var(--primary) 2px;
+}
+.about:hover{
+    background: var(--light);
+    color: var(--primary);
+    border:solid var(--primary) 2px;
+    transition: .3s ease-in-out;
+    box-shadow: #0f172a 0px 5px 15px;
+}
+
+.paragh {
+    text-align: justify;
+    margin-top: 15px;
+    color: var(--gray);
+    line-height: 1.6;
+}
+
+/* Responsive Tablet & Mobile */
+@media screen and (max-width: 992px) {
+    main {
+        flex-direction: column;
+    }
+    .jumbotron h1 {
+        font-size: 2.5rem;
+    }
+}
